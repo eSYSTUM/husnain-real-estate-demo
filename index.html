@@ -23,9 +23,13 @@ header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(10,31,26,.92);co
 .logo b{font-family:"Playfair Display",serif;font-size:20px;letter-spacing:.4px;display:block;line-height:1.1}
 .logo span{font-size:11px;letter-spacing:3px;color:var(--gold2);text-transform:uppercase}
 .links{display:none;gap:28px;font-weight:600;font-size:15px}
+.mnav{display:flex;gap:8px;overflow-x:auto;padding:0 4% 12px;scrollbar-width:none}
+.mnav::-webkit-scrollbar{display:none}
+.mnav a{flex:0 0 auto;border:1px solid rgba(232,200,119,.55);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:700}
+.mnav a:active{background:var(--gold);color:#231a05}
 .links a:hover{color:var(--gold2)}
 .callbtn{background:linear-gradient(135deg,var(--gold),#a87e22);color:#fff;padding:11px 20px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;padding:150px 0 80px;overflow:hidden;background:var(--ink)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;padding:196px 0 80px;overflow:hidden;background:var(--ink)}
 .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;animation:slowzoom 26s ease-in-out infinite alternate}
 @keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,31,26,.55),rgba(10,31,26,.25) 45%,rgba(10,31,26,.92))}
@@ -100,7 +104,7 @@ footer b{color:#fff;font-family:"Playfair Display",serif;font-size:20px}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.16,1,.3,1)}
 .reveal.in{opacity:1;transform:none}
-@media(min-width:820px){.links{display:flex}.stats{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.svc{grid-template-columns:repeat(3,1fr)}.about{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:820px){.links{display:flex}.mnav{display:none}.stats{grid-template-columns:repeat(4,1fr)}.grid{grid-template-columns:repeat(3,1fr)}.svc{grid-template-columns:repeat(3,1fr)}.about{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -109,7 +113,7 @@ footer b{color:#fff;font-family:"Playfair Display",serif;font-size:20px}
 <a class="logo" href="#"><span class="mark">H</span><span><b>Husnain</b><span>Real Estate</span></span></a>
 <nav class="links"><a href="#properties">Properties</a><a href="#areas">Areas</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <a class="callbtn" href="tel:+923302807970">Call 0330 2807970</a>
-</div></header>
+</div><nav class="mnav"><a href="#properties">Properties</a><a href="#areas">Areas</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 
 <div class="hero">
 <img class="bg" src="assets/hero.webp" alt="Luxury home in Islamabad at dusk">
