@@ -159,7 +159,7 @@ footer b{color:#fff;font-family:"Playfair Display",serif;font-size:20px}
 <p class="kicker reveal">Our Areas</p>
 <h2 class="reveal">We Know These Streets by Heart</h2>
 <p class="lead reveal">Har sector ki qeemat, har gali ka haal. Hum sirf unhi ilaqon mein kaam karte hain jahan hum khud roz maujood hote hain.</p>
-<div class="areas reveal" id="areas"></div>
+<div class="areas reveal" id="areasList"></div>
 </div></section>
 
 <section class="dark" id="services"><div class="wrap">
@@ -214,7 +214,7 @@ Office No. 4, Rehman Plaza, Mughal Market, G-13/2, Islamabad<br>
 
 <script>
 const areas=["G-13","G-14","G-15","F-14","F-15","Top City","Faisal Town"];
-document.getElementById("areas").innerHTML=areas.map(a=>`<span><i>◆</i>${a}</span>`).join("");
+document.getElementById("areasList").innerHTML=areas.map(a=>`<span><i>◆</i>${a}</span>`).join("");
 const track=document.getElementById("track");
 const line=areas.map(a=>`<span>${a.toUpperCase()} ✦ SALE ✦ RENT</span>`).join("");
 track.innerHTML=line+line;
